@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>anime gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">home</a>
+  <a href="details.html">details</a>
+  <a href="about.html">about</a>
+  <a href="new-character-form.html">add a character</a>
+</nav>
+
+<h1>anime character gallery</h1>
+
+<input id="searchInput" type="text" placeholder="search by name" oninput="filterCards()">
+
+<div class="gallery">
+
+  <div class="card" data-name="naruto">
+    <img src="images/hero1.jpg" alt="naruto">
+    <h3>naruto</h3>
+    <p>universe: naruto. role: hero. power: ninja.</p>
+    <a href="details.html">details</a>
+  </div>
+
+  <div class="card" data-name="goku">
+    <img src="images/hero2.jpg" alt="goku">
+    <h3>goku</h3>
+    <p>universe: dragon ball. role: hero. power: fighter.</p>
+    <a href="details.html">details</a>
+  </div>
+
+  <div class="card" data-name="luffy">
+    <img src="images/hero3.jpg" alt="luffy">
+    <h3>luffy</h3>
+    <p>universe: one piece. role: hero. power: rubber.</p>
+    <a href="details.html">details</a>
+  </div>
+
+  <div class="card" data-name="levi">
+    <img src="images/hero4.jpg" alt="levi">
+    <h3>levi</h3>
+    <p>universe: attack on titan. role: soldier. power: speed.</p>
+    <a href="details.html">details</a>
+  </div>
+
+  <div class="card" data-name="light">
+    <img src="images/hero5.jpg" alt="light">
+    <h3>light yagami</h3>
+    <p>universe: death note. role: villain. power: death note.</p>
+    <a href="details.html">details</a>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
